@@ -1,10 +1,10 @@
 ## Changes introduced with Pyinotify 0.9.0
 
-* It is possible to stop Notifier instance from its associated event loop's callback function, see [[this commit|http://git.dbzteam.org/pyinotify/commit/?id=a3fbdda201166260886f2644f4fe725e5a832fd5]].
-* It is safe now to call add_watch() multiple times on the same path without any risk of modifying existing watches, see [[this commit|http://git.dbzteam.org/pyinotify/commit/?id=f7510650b8e9950247d14841967eb64d0b2d0294]].
+* It is possible to stop `Notifier` instance from its associated event loop's callback function, see [[this commit|http://git.dbzteam.org/pyinotify/commit/?id=a3fbdda201166260886f2644f4fe725e5a832fd5]].
+* It is safe now to call `add_watch()` multiple times on the same path without any risk of modifying existing watches, see [[this commit|http://git.dbzteam.org/pyinotify/commit/?id=f7510650b8e9950247d14841967eb64d0b2d0294]].
 * Similar events can be coalesced together, see [[this commit|http://git.dbzteam.org/pyinotify/commit/?id=134f1628ed438995b0367c76ea749d9d11067eb6]].
 
-## Changes introduced with Pyinotify 0.8.9 =
+## Changes introduced with Pyinotify 0.8.9
 
 * The syntax of exclusion filter files has changed see the [[related commit|http://git.dbzteam.org/pyinotify/commit/?id=7bbd6dab1c317314161567a6088076282100f736]] and the new syntax [[exclude.lst|http://github.com/seb-m/pyinotify/tree/master/python2/examples/exclude.lst]]. This new way of parsing external patterns is safer.
 * Pyinotify is not licensed anymore under GPL2+, its new license is now the [[MIT License|http://www.opensource.org/licenses/mit-license.php]].
