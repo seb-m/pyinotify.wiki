@@ -105,7 +105,7 @@ Class [[ThreadedNotifier|http://trac.dbzteam.org/pyinotify/pyinotify-api/pyinoti
       wdd = wm.add_watch('/tmp', mask, rec=True)
 ```
 
-At any moment we can for example remove the watch on '/tmp' like that
+At any moment we can for example remove the watch on `/tmp` like that
 
 ```python
       if wdd['/tmp'] > 0:  # test if the wd is valid, ie. if /tmp is being watched, this test is not mandatory though
