@@ -2,7 +2,7 @@ List of Pages
 
 * [[Install]]
 * [[Tutorial]]
-* [[Handling-Events]]
-* [[Recent-Developments]]
-* [[List-of-Examples]]
-* [[Frequently-Asked-Questions]] 
+* [[Handling events|Handling-Events]]
+* [[Recent developments|Recent-Developments]]
+* [[List of examples|List-of-Examples]]
+* [[Frequently asked questions|Frequently-Asked-Questions]] 
