@@ -35,7 +35,7 @@ Python 3 brings lot of changes it currently seems impossible to maintain a singl
 
 ## Generate Documentation
 
-You can [[online|/pyinotify-api browse the documentation]] or you can generate it directly from the source code with [[Epydoc|http://epydoc.sourceforge.net/]]:
+You can [[browse the documentation online|http://github.com/seb-m/pyinotify/wiki]] or you can generate it directly from the source code with [[Epydoc|http://epydoc.sourceforge.net/]]:
 
 1. Install a recent version of Epydoc (package python-epydoc on Debian/Ubuntu systems)
 2. Run this command:
