@@ -1,4 +1,4 @@
-List of Pages
+## Documentation
 
 * [[Install]]
 * [[Tutorial]]
