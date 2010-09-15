@@ -1,4 +1,4 @@
-## short examples
+## Short Examples
 
 * [[loop.py|http://github.com/seb-m/pyinotify/tree/master/python2/examples/loop.py]]: minimal example, should be read first
 * [[daemon.py|http://github.com/seb-m/pyinotify/tree/master/python2/examples/daemon.py]]: simple example demonstrating how to daemonize pyinotify
@@ -11,6 +11,7 @@
 * [[tutorial_asyncnotifier.py|http://github.com/seb-m/pyinotify/tree/master/python2/examples/tutorial_asyncnotifier.py]]: simple example using `AsyncNotifier` class as notifier (relies on [[asyncore|http://docs.python.org/library/asyncore.html]] module)
 * [[tutorial_notifier.py|http://github.com/seb-m/pyinotify/tree/master/python2/examples/tutorial_notifier.py]] and [[tutorial_threadednotifier.py|http://github.com/seb-m/pyinotify/tree/master/python2/examples/tutorial_threadednotifier.py]] are used as examples in the [[tutorial|http://trac.dbzteam.org/pyinotify/wiki/Tutorial]]
 * [[autocompile.py|http://github.com/seb-m/pyinotify/tree/master/python2/examples/autocompile.py]] can be used to recompile a target automatically when monitored files are modified.
-* [[|http://github.com/seb-m/pyinotify/tree/master/python2/examples/coalesce.py coalesce.py]]: coalescing events.
+* [[coalesce.py|http://github.com/seb-m/pyinotify/tree/master/python2/examples/coalesce.py]]: coalescing events.
+
 
 Directly browse [[examples files|http://github.com/seb-m/pyinotify/tree/master/python2/examples]] from Pyinotify's repository.
