@@ -1,4 +1,4 @@
-## Subclassing ProcessEvent
+# Subclassing ProcessEvent
 We can subclass `ProcessEvent` and provide our own event handler by defining appropriate methods. See the commented example below:
 
 ```python
@@ -61,17 +61,4 @@ But, some watches may need a different kind of processing, you can attach them a
 
 ```python
 wm.add_watch('/one/path', pyinotify.ALL_EVENTS, proc_fun=MyEventHandler())
-```
-
-## Logging messages
-
-pyinotify use the logging module of the standard library, you can access it through `pyinotify.log` attibute and for example set its level to `log.setLevel(level)` (by default the level is set to 20 when pyinotify is imported and is set to 10 when it is executed from command line.
-
-```python
-import pyinotify
-# [...]
-# Modify logging level
-pyinotify.log.setLevel(10)
-# output debug message
-pyinotify.log.debug('debug msg2')
 ```
