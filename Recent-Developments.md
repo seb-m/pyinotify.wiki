@@ -64,7 +64,6 @@ if __name__ == '__main__':
 
 * `select.poll` timeout's value is set to `None` when called from `Notifier` and `ThreadedNotifier`.
 * `Notifier's` constructor accepts `read_freq`, `threshold` and `timeout` as parameters, for specifying at which frequency and when to read new events. `read_freq` sets the minimal period of time between two read of events (0s by default), sleeping during the rest of time. `threshold` is the minimal size (0 byte by default) of accumulated events needed before processing the queue (must be used in combination with `read_freq`, read the docstrings for more details). `timeout` is the parameter given to `select.poll`.
-
 ```python
 # examples:
 n = Notifier(wm, read_freq=0, threshold=0, timeout=None)  # values by default read events asap
@@ -81,7 +80,6 @@ n = Notifier(wm, read_freq=5, threshold=512)  # read events every 5s if size to 
 ### Daemonize pyinotify
 
 * Ability to detach and daemonize Notifier instances, see [[daemon.py|http://github.com/seb-m/pyinotify/tree/master/python2/examples/daemon.py]]
-
 ```python
 notifier.loop(daemonize=True)  # By default writes its pid to /var/run/<scriptname>.pid
 ```
@@ -96,7 +94,6 @@ notifier.loop(daemonize=True)  # By default writes its pid to /var/run/<scriptna
 ### Various improvements
 
 * There is a way to delegate initialization to `my_init(*kargs)` when `ProcessEvent's` subclass is instantiated. Override this method in your subclass for achieving custom initialization. Moreover, you must instantiate your class with keyworded arguments, see the following example [[chain.py|http://github.com/seb-m/pyinotify/tree/master/python2/examples/chain.py]].
-
 ```python
 class Log(ProcessEvent):
     def my_init(self, pathname):
