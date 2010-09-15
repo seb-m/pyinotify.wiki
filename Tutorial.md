@@ -25,9 +25,9 @@ Let's start a more detailed example. Say, we want to monitor the temp directory 
 
 Now there are several strategies for reading the events and taking appropriate actions, among them there are three popular patterns:
 
-1. Monitoring endlessly with [[loop()|http://trac.dbzteam.org/pyinotify/pyinotify-api/pyinotify.Notifier-class.html#loop]]'s method of [[Notifier|http://trac.dbzteam.org/pyinotify/pyinotify-api/pyinotify.Notifier-class.html]], in this case the current process will be dedicated to this task, maybe interleaving each non-deterministic event loop with an unrelated callback method execution if needed (e.g. see method `on_loop()` in [[daemon.py|http://github.com/seb-m/pyinotify/tree/master/python2/examples/daemon.py]]).
+1. Monitoring endlessly with [[loop()|http://seb-m.github.com/pyinotify/pyinotify.Notifier-class.html#loop]]'s method of [[Notifier|http://seb-m.github.com/pyinotify/pyinotify.Notifier-class.html]], in this case the current process will be dedicated to this task, maybe interleaving each non-deterministic event loop with an unrelated callback method execution if needed (e.g. see method `on_loop()` in [[daemon.py|http://github.com/seb-m/pyinotify/tree/master/python2/examples/daemon.py]]).
 2. Monitoring periodically by constructing your `Notifier` with a `timeout` value and explicitly calling processing methods whenever it's convenient. In this case it does not block your current thread but it could also lead to a small loss of reactivity or an increased use of resources if `timeout` value is set too small. 
-3. Spawning a new thread for monitoring events independently, this method instantiates [[ThreadedNotifier|http://trac.dbzteam.org/pyinotify/pyinotify-api/pyinotify.ThreadedNotifier-class.html]].
+3. Spawning a new thread for monitoring events independently, this method instantiates [[ThreadedNotifier|http://seb-m.github.com/pyinotify/pyinotify.ThreadedNotifier-class.html]].
 
 Which is the right strategy mainly depends on your needs and on your context, in the next sections we will briefly implement each ones of these strategies. 
 
@@ -40,7 +40,7 @@ import pyinotify
 wm = pyinotify.WatchManager()
 ```
 
-The following class inherits from [[ProcessEvent|http://trac.dbzteam.org/pyinotify/pyinotify-api/pyinotify.ProcessEvent-class.html]] (the processing base class), it will handle notifications and take actions through specifics processing methods whose the name follows this convention: process_EVENT_TYPE where EVENT_TYPE is the type of event to process (see [[EventsCodes|http://trac.dbzteam.org/pyinotify/pyinotify-api/pyinotify.EventsCodes-class.html]]).
+The following class inherits from [[ProcessEvent|http://seb-m.github.com/pyinotify/pyinotify.ProcessEvent-class.html]] (the processing base class), it will handle notifications and take actions through specifics processing methods whose the name follows this convention: process_EVENT_TYPE where EVENT_TYPE is the type of event to process (see [[EventsCodes|http://seb-m.github.com/pyinotify/pyinotify.EventsCodes-class.html]]).
 
 
 ```python
@@ -56,7 +56,7 @@ class EventHandler(pyinotify.ProcessEvent):
 
 ### Next, we describe respectively the code instanciating Notifier's class and the one using ThreadedNotifier
 
-Class [[Notifier|http://trac.dbzteam.org/pyinotify/pyinotify-api/pyinotify.Notifier-class.html]] (see [[tutorial_notifier.py|http://github.com/seb-m/pyinotify/tree/master/python2/examples/tutorial_notifier.py]]):
+Class [[Notifier|http://seb-m.github.com/pyinotify/pyinotify.Notifier-class.html]] (see [[tutorial_notifier.py|http://github.com/seb-m/pyinotify/tree/master/python2/examples/tutorial_notifier.py]]):
 
 ```python
       handler = EventHandler()
@@ -64,7 +64,7 @@ Class [[Notifier|http://trac.dbzteam.org/pyinotify/pyinotify-api/pyinotify.Notif
       # Internally, 'handler' is a callable object which on new events will be called like this: handler(new_event)
 ```
 
-The next statement [[adds a new watch|http://trac.dbzteam.org/pyinotify/pyinotify-api/pyinotify.WatchManager-class.html#add_watch]] on the first parameter and recursively on all its subdirectories (with `rec=True`), note that symlinks are not followed. By default, the monitoring is limited to the level of the given directory. It returns a `dict` where keys are paths and values are their corresponding watch descriptors (wd). An unique wd is attributed to every new watch. It is useful (and often necessary) to keep those wds for further [[updating|http://trac.dbzteam.org/pyinotify/pyinotify-api/pyinotify.WatchManager-class.html#update_watch]] or [[removing|http://trac.dbzteam.org/pyinotify/pyinotify-api/pyinotify.WatchManager-class.html#rm_watch]] some of those watches.
+The next statement [[adds a new watch|http://seb-m.github.com/pyinotify/pyinotify.WatchManager-class.html#add_watch]] on the first parameter and recursively on all its subdirectories (with `rec=True`), note that symlinks are not followed. By default, the monitoring is limited to the level of the given directory. It returns a `dict` where keys are paths and values are their corresponding watch descriptors (wd). An unique wd is attributed to every new watch. It is useful (and often necessary) to keep those wds for further [[updating|http://seb-m.github.com/pyinotify/pyinotify.WatchManager-class.html#update_watch]] or [[removing|http://seb-m.github.com/pyinotify/pyinotify.WatchManager-class.html#rm_watch]] some of those watches.
 
 ```python
       wdd = wm.add_watch('/tmp', mask, rec=True)
@@ -95,7 +95,7 @@ And then check for and process events with a function such as this:
 
 This method is ideal for event-driven GUI applications (e.g. GTK). You can setup a timer event which calls `quick_check()` every few hundred milliseconds.  This primary advantage of this is that inotify's events are processed in the same thread as other GUI events thus avoiding the complexity of multi-threaded applications. The downside of this method could be the risk of over-polling if the timeout value is too short, you'll have to find the right balance between reactivity and resources overhead.
 
-Class [[ThreadedNotifier|http://trac.dbzteam.org/pyinotify/pyinotify-api/pyinotify.ThreadedNotifier-class.html]] (see [[tutorial_threadednotifier.py|http://github.com/seb-m/pyinotify/tree/master/python2/examples/tutorial_threadednotifier.py]]):
+Class [[ThreadedNotifier|http://seb-m.github.com/pyinotify/pyinotify.ThreadedNotifier-class.html]] (see [[tutorial_threadednotifier.py|http://github.com/seb-m/pyinotify/tree/master/python2/examples/tutorial_threadednotifier.py]]):
 
 ```python
       notifier = pyinotify.ThreadedNotifier(wm, EventHandler())
@@ -130,7 +130,7 @@ This is it, most of the code is written, next, we can add, update or remove watc
       notifier.stop()
 ```
 
-### Class [[AsyncNotifier|http://trac.dbzteam.org/pyinotify/pyinotify-api/pyinotify.AsyncNotifier-class.html]] (see [[tutorial_asyncnotifier.py|http://github.com/seb-m/pyinotify/tree/master/python2/examples/tutorial_asyncnotifier.py]]):
+### Class [[AsyncNotifier|http://seb-m.github.com/pyinotify/pyinotify.AsyncNotifier-class.html]] (see [[tutorial_asyncnotifier.py|http://github.com/seb-m/pyinotify/tree/master/python2/examples/tutorial_asyncnotifier.py]]):
 
 ```python
 notifier = pyinotify.AsyncNotifier(wm, EventHandler())
