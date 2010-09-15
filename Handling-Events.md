@@ -1,4 +1,4 @@
-# Subclassing ProcessEvent
+## Subclassing ProcessEvent
 We can subclass `ProcessEvent` and provide our own event handler by defining appropriate methods. See the commented example below:
 
 ```python
