@@ -45,12 +45,20 @@ if __name__ == '__main__':
 
 ### Chaining several processing functions together
 
-* ProcessEvent instances can be chained, see [[chain.py|http://github.com/seb-m/pyinotify/tree/master/python2/examples/chain.py|].
+* ProcessEvent instances can be chained together, see [[chain.py|http://github.com/seb-m/pyinotify/tree/master/python2/examples/chain.py]].
 
 
 ### Debugging and statistics
 
-* Use the [[module|http://docs.python.org/library/logging.html logging]] through `pyinotify.log` attribute to manage errors and debugging informations. Every 'print' statements have been removed.
+* The [[module|http://docs.python.org/library/logging.html logging module]] is used for debugging and logging errors, it can be accessed through `pyinotify.log` and its level set with `log.setLevel(level)` (by default the level is set to 20 when pyinotify is imported and is set to 10 when it is executed from command line
+```python
+import pyinotify
+# [...]
+# Modify logging level
+pyinotify.log.setLevel(10)
+# output debug message
+pyinotify.log.debug('debug msg2')
+```
 * There is a tiny functionality available to display statistics see new option `-s` (from command line) and this example [[stats.py|http://github.com/seb-m/pyinotify/tree/master/python2/examples/stats.py]], which has given this output
 
 
