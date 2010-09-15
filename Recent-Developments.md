@@ -51,7 +51,7 @@ if __name__ == '__main__':
 ### Debugging and statistics
 
 * Use the [[module|http://docs.python.org/library/logging.html logging]] through `pyinotify.log` attribute to manage errors and debugging informations. Every 'print' statements have been removed.
-* There is a tiny functionality available to display statistics see new option `-s` (from command line) and this example [[stats.py|http://github.com/seb-m/pyinotify/tree/master/python2/examples/stats.py]], which has given this output:
+* There is a tiny functionality available to display statistics see new option `-s` (from command line) and this example [[stats.py|http://github.com/seb-m/pyinotify/tree/master/python2/examples/stats.py]], which has given this output
 
 
 
