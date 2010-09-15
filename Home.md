@@ -7,4 +7,5 @@
 * [[Handling events|Handling-Events]]
 * [[Recent developments|Recent-Developments]]
 * [[List of examples|List-of-Examples]]
-* [[Frequently asked questions|Frequently-Asked-Questions]] 
+* [[Frequently asked questions|Frequently-Asked-Questions]]
+* [[Closed Trac issues|http://trac.dbzteam.org/pyinotify/report/6]]
