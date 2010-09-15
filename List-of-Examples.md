@@ -9,7 +9,7 @@
 * [[stats_threaded.py|http://github.com/seb-m/pyinotify/tree/master/python2/examples/stats_threaded.py]] has the same purpose than `stats.py` but use a separate thread instead, this demonstrate how to use `ThreadedNotifier`
 * [[transient_file.py|http://github.com/seb-m/pyinotify/tree/master/python2/examples/transient_file.py]] and [[transient_file.sh|http://github.com/seb-m/pyinotify/tree/master/python2/examples/transient_file.sh]] is used for watching a transient file
 * [[tutorial_asyncnotifier.py|http://github.com/seb-m/pyinotify/tree/master/python2/examples/tutorial_asyncnotifier.py]]: simple example using `AsyncNotifier` class as notifier (relies on [[asyncore|http://docs.python.org/library/asyncore.html]] module)
-* [[tutorial_notifier.py|http://github.com/seb-m/pyinotify/tree/master/python2/examples/tutorial_notifier.py]] and [[tutorial_threadednotifier.py|http://github.com/seb-m/pyinotify/tree/master/python2/examples/tutorial_threadednotifier.py]] are used as examples in the [[tutorial|http://trac.dbzteam.org/pyinotify/wiki/Tutorial]]
+* [[tutorial_notifier.py|http://github.com/seb-m/pyinotify/tree/master/python2/examples/tutorial_notifier.py]] and [[tutorial_threadednotifier.py|http://github.com/seb-m/pyinotify/tree/master/python2/examples/tutorial_threadednotifier.py]] are used as examples in the [[Tutorial]]
 * [[autocompile.py|http://github.com/seb-m/pyinotify/tree/master/python2/examples/autocompile.py]] can be used to recompile a target automatically when monitored files are modified.
 * [[coalesce.py|http://github.com/seb-m/pyinotify/tree/master/python2/examples/coalesce.py]]: coalescing events.
 
