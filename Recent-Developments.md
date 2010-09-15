@@ -50,7 +50,7 @@ if __name__ == '__main__':
 
 ### Debugging and statistics
 
-* The [[module|http://docs.python.org/library/logging.html logging module]] is used for debugging and logging errors, it can be accessed through `pyinotify.log` and its level set with `log.setLevel(level)` (by default the level is set to 20 when pyinotify is imported and is set to 10 when it is executed from command line
+* The [[logging module|http://docs.python.org/library/logging.html]] is used for debugging and logging errors, it can be accessed through `pyinotify.log` and its level set with `log.setLevel(level)` (by default the level is set to 20 when pyinotify is imported and is set to 10 when it is executed from command line
 ```python
 import pyinotify
 # [...]
