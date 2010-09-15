@@ -31,7 +31,7 @@ Now there are several strategies for reading the events and taking appropriate a
 
 Which is the right strategy mainly depends on your needs and on your context, in the next sections we will briefly implement each ones of these strategies. 
 
-### Let's start with their common code:
+### Let's start with their common code
 
 ```python
 import pyinotify
@@ -54,7 +54,7 @@ class EventHandler(pyinotify.ProcessEvent):
         print "Removing:", event.pathname
 ```
 
-### Next, we describe respectively the code which instantiate Notifier's class and the threaded code using ThreadedNotifier:
+### Next, we describe respectively the code instanciating Notifier's class and the one using ThreadedNotifier
 
 Class [[Notifier|http://trac.dbzteam.org/pyinotify/pyinotify-api/pyinotify.Notifier-class.html]] (see [[tutorial_notifier.py|http://github.com/seb-m/pyinotify/tree/master/python2/examples/tutorial_notifier.py]]):
 
