@@ -12,7 +12,7 @@ $ python -m pyinotify
 $ python -m pyinotify my-dir-to-watch
 ```
 
-Obviouly my-dir-to-watch must be a path leading to a valid directory. If you go into that directory, and take some actions on its content (read a file...) you should observe new events.
+Obviously my-dir-to-watch must be a path leading to a valid directory. If you go into that directory, and take some actions on its content (read a file...) you should observe new events.
 
 Type this command to visualize all the different options:
 
