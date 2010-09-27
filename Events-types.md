@@ -10,6 +10,8 @@ flags = pyinotify.IN_CREATE | pyinotify.IN_DELETE
 flags = pyinotify.ALL_EVENTS
 ```
 
+Details of the [[EventsCodes|http://seb-m.github.com/pyinotify/pyinotify.EventsCodes-class.html]] class: 
+
 * `IN_ACCESS`: a file was accessed
 * `IN_ATTRIB`: a metadata changed
 * `IN_CLOSE_NOWRITE`: an unwritable file was closed
