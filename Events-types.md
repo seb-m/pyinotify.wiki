@@ -1,6 +1,14 @@
 # The EventsCodes Class
 
-This class represents the events and flags used by inotify.
+This class represents the events and flags used by inotify. You probably want to access and event code like this:
+```python
+import pyinotify
+
+# To specify two or more events codes just orwize them
+flags = pyinotify.IN_CREATE | pyinotify.IN_DELETE
+# Or if you want to be notified for all events just use this shortcut
+flags = pyinotify.ALL_EVENTS
+```
 
 * `IN_ACCESS`: a file was accessed
 * `IN_ATTRIB`: a metadata changed
