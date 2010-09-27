@@ -16,7 +16,7 @@ Details of the [[EventsCodes|http://seb-m.github.com/pyinotify/pyinotify.EventsC
 * `IN_ATTRIB`: a metadata changed
 * `IN_CLOSE_NOWRITE`: an unwritable file was closed
 * `IN_CLOSE_WRITE`: a writable file was closed
-* `IN_CREATE`: file/directory was created in watched directory
+* `IN_CREATE`: a file/directory was created in watched directory
 * `IN_DELETE`: a file/directory was deleted in watched directory
 * `IN_DELETE_SELF`: a watched item itself was deleted
 * `IN_DONT_FOLLOW`: don't follow a symlink (since kernel 2.6.15)
