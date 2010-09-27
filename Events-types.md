@@ -3,7 +3,6 @@
 This class represents the events and flags used by inotify. You probably want to access and event code like this:
 ```python
 import pyinotify
-
 # To specify two or more events codes just orize them
 flags = pyinotify.IN_CREATE | pyinotify.IN_DELETE
 # Or if you want to be notified for all events just use this shortcut
