@@ -14,4 +14,4 @@
 * [[coalesce.py|http://github.com/seb-m/pyinotify/tree/master/python2/examples/coalesce.py]]: coalescing events.
 
 
-Directly browse [[examples files|http://github.com/seb-m/pyinotify/tree/master/python2/examples]] from Pyinotify's repository.
+Directly browse all these [[examples files|http://github.com/seb-m/pyinotify/tree/master/python2/examples]] from Pyinotify's repository.
