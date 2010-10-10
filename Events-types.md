@@ -1,6 +1,6 @@
 # The EventsCodes Class
 
-This class represents the events and flags used by inotify. You probably want to access and event code like this:
+This class represents the events and flags used by inotify. You can manipulate them like this:
 ```python
 import pyinotify
 # To specify two or more events codes just orize them
