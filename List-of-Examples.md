@@ -15,3 +15,5 @@
 
 
 Directly browse all these [[examples files|http://github.com/seb-m/pyinotify/tree/master/python2/examples]] from Pyinotify's repository.
+
+If you have short, self-contained examples you want to share please send me them, I will include them in this directory.
