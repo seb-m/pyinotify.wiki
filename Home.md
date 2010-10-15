@@ -12,3 +12,5 @@
 * [[Frequently asked questions|Frequently-Asked-Questions]]
 * [[Pyinotify's questions on Stackoverflow|http://stackoverflow.com/questions/tagged/pyinotify]]
 * [[Closed Trac issues|http://trac.dbzteam.org/pyinotify/report/6]]
+
+*Feel free to edit and improve any of these pages.*
