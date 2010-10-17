@@ -1,7 +1,7 @@
 ## Changes introduced with Pyinotify 0.9.1
 
 * Added new command line options `--version`, `--raw-format` (to disable colorized output).
-* Added new method `WatchManager.close()` to close inotify's file descriptor (and delete all watches), see [[commit|http://github.com/seb-m/pyinotify/commit/80e1afc95893350e6e59230993e26376e279327c]].
+* Added new method `WatchManager.close()` to explicitly close inotify's file descriptor (and delete all watches), see [[commit|http://github.com/seb-m/pyinotify/commit/80e1afc95893350e6e59230993e26376e279327c]].
 * Removed option `force_kill` of notifier's daemonization, it could be abused, also support new option `pid_file=False` to not write the pid into a file, see [[commit1|http://github.com/seb-m/pyinotify/commit/155e2f5d0dfeff210198856b2b03d53d8e810c52]] and [[commit2|http://github.com/seb-m/pyinotify/commit/909f985842fcae8a45d9591017112186e68a723d]].
 
 ## Changes introduced with Pyinotify 0.9.0
