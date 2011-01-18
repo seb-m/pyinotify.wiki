@@ -1,11 +1,9 @@
 ## Dependencies
 
-* Linux Kernel >= 2.6.13
-* Python (CPython) >= 2.4
-* Libc >= 2.4
+* Linux kernel ≥ 2.6.13
+* Python ≥ 2.4
+* A libc with inotify's binding
 * ctypes module is [[part of standard library|http://docs.python.org/lib/module-ctypes.html]] since Python 2.5 and can be installed on Python 2.4 through [[this module|http://python.net/crew/theller/ctypes/]]
-* [optional] [[Epydoc|http://epydoc.sourceforge.net/]] (only needed for extracting docstrings and regenerate documentation)
-
 
 ## Install Pyinotify on Python 2.4+
 
