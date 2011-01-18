@@ -3,7 +3,7 @@
 * Linux kernel ≥ 2.6.13
 * Python ≥ 2.4
 * A libc with inotify's binding
-* ctypes module ([[part of standard library|http://docs.python.org/lib/module-ctypes.html]] since Python 2.5 and can be installed on Python 2.4 through [[this module|http://python.net/crew/theller/ctypes/]])
+* ctypes ([[part of standard library|http://docs.python.org/lib/module-ctypes.html]] since Python 2.5 and can be installed on Python 2.4 through [[this module|http://python.net/crew/theller/ctypes/]])
 
 ## Install Pyinotify on Python 2.4+
 
