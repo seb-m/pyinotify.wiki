@@ -18,9 +18,9 @@
 ```sh
    sudo easy_install pyinotify
 ```
-3. Check pyinotify is working alright [run pyinotify from command line and watch /tmp (default watched directory)]
+3. Check pyinotify is working alright 
 ```sh
-   python -m pyinotify -v
+   python -m pyinotify -v /tmp  # This will run pyinotify and watch /tmp 
 ```
 
 ## Install Pyinotify on Python 3.x
