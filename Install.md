@@ -7,7 +7,7 @@
 
 ## Install Pyinotify on Python 2.4+
 
-1. Make sure easy_install is installed:
+1. Make sure `easy_install` is installed:
 ```sh
    sudo apt-get install python-setuptools
    # or alternatively
