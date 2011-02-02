@@ -1,6 +1,6 @@
 ## Changes introduced with Pyinotify 0.9.2 (upcoming)
 
-* Added support for systems without ctypes/libc/libc+inotiy. This works by compiling a C file accessing inotify's syscalls (like in pyinotify 0.7.1). However it should be noted, this file is not compiled unless necessary, `setup.py` try to detect if needs it or not. As before, in the most common case where `ctypes` are used to access inotify, `pyinotify.py` still can be used as a standalone file. For more details see [[this commit|https://github.com/seb-m/pyinotify/commit/fec920a2146f78802f1a28a7f4c47f5c97426a7e]].
+* Added support for systems without ctypes / libc / libc+inotiy. This works by compiling a C file accessing inotify's syscalls (like in pyinotify 0.7.1). However it should be noted, this file is not compiled unless necessary, `setup.py` try to detect if needs it or not. As before, in the most common case where `ctypes` are used to access inotify, `pyinotify.py` still can be used as a standalone file. For more details see [[this commit|https://github.com/seb-m/pyinotify/commit/fec920a2146f78802f1a28a7f4c47f5c97426a7e]].
 
 
 ## Changes introduced with Pyinotify 0.9.1
