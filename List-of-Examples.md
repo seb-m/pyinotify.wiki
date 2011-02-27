@@ -16,4 +16,8 @@
 
 Directly browse all these [[examples files|http://github.com/seb-m/pyinotify/tree/master/python2/examples]] from Pyinotify's repository.
 
-If you have short, self-contained examples you want to share please send me them, I will include them in this directory.
+## Third parties examples / projects
+
+If you wrote a short, self-contained example / project using Pyinotify and you want to share it, please edit this section or drop me a mail and I will include it in this section.
+
+* Alexander Bernauer's [[react project|https://github.com/copton/react]] to trigger execution of test suites
