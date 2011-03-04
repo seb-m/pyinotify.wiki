@@ -54,7 +54,7 @@ class EventHandler(pyinotify.ProcessEvent):
         print "Removing:", event.pathname
 ```
 
-### Next, we describe respectively the code instanciating Notifier's class and the one using ThreadedNotifier
+Next, we describe respectively the code instanciating Notifier's class and the one using ThreadedNotifier
 
 Class [[Notifier|http://seb-m.github.com/pyinotify/pyinotify.Notifier-class.html]] (see [[tutorial_notifier.py|http://github.com/seb-m/pyinotify/tree/master/python2/examples/tutorial_notifier.py]]):
 
@@ -130,7 +130,7 @@ This is it, most of the code is written, next, we can add, update or remove watc
       notifier.stop()
 ```
 
-### Class [[AsyncNotifier|http://seb-m.github.com/pyinotify/pyinotify.AsyncNotifier-class.html]] (see [[tutorial_asyncnotifier.py|http://github.com/seb-m/pyinotify/tree/master/python2/examples/tutorial_asyncnotifier.py]]):
+Class [[AsyncNotifier|http://seb-m.github.com/pyinotify/pyinotify.AsyncNotifier-class.html]] (see [[tutorial_asyncnotifier.py|http://github.com/seb-m/pyinotify/tree/master/python2/examples/tutorial_asyncnotifier.py]]):
 
 ```python
 notifier = pyinotify.AsyncNotifier(wm, EventHandler())
