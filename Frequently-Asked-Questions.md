@@ -6,5 +6,5 @@
    * Refer to this [[open issue|http://github.com/seb-m/pyinotify/issues/issue/2]]. 
  * How can I use Pyinotify on MacOSX or on Windows ?
    * You can't, Pyinotify exclusively works under Linux
- * I've watched a directory with argument `rec=True` but after that new directory created inside are not automatically watched
+ * I've watched a directory with argument `rec=True` but after that if a new directory is created inside it is not automatically watched
    * You'll most likely want to use an additional argument `auto_add=True` when calling the method `add_watch()` 
