@@ -30,8 +30,8 @@ Currently Pyinotify uses a separate code branch for handling Python ≥ 3. The s
 You can [[browse the documentation online|http://seb-m.github.com/pyinotify/]] or you can generate it directly from the source code with [[Epydoc|http://epydoc.sourceforge.net/]]:
 
 1. Install a recent version of Epydoc (package python-epydoc on Debian/Ubuntu systems)
-2. Run this command:
+2. Under `python2` Run this command:
 ```sh
    make doc
 ```
-3. It should have generated a bunch of html files under docstrings/
+3. It generate a bunch of html files under `python2/docstrings/`
