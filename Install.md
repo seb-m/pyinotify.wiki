@@ -23,13 +23,7 @@
 
 ## Install Pyinotify on Python 3.x
 
-Python 3 brings lot of changes it currently seems impossible to maintain a single code for all Python versions >= 2.4. If you intend to use Pyinotify with Python versions >= 3.0 then you should proceed like this:
-
-1. Download [[Pyinotify 0.8.9+|http://seb.dbzteam.org/pub/pyinotify/releases]] or a [[snapshot|http://github.com/seb-m/pyinotify/archives/master]]
-2. Uncompress it, cd to its root directory then for instance assuming your target Python interpreter is Python3.1 type
-```sh
-   sudo python3.1 setup.py install 
-```
+Currently Pyinotify uses a separate code branch for handling Python ≥ 3. The setup.py script should automatically detect which branch to install. For instance `python3.1 setup.py` will use Pyinotify for Python 3.
 
 ## Generate Documentation
 
