@@ -23,7 +23,7 @@
 
 ## Install Pyinotify on Python 3.x
 
-Currently Pyinotify uses a separate code branch for handling Python ≥ 3. `setup.py` should automatically detect which branch to install. For instance `python3.1 setup.py` will use Pyinotify for Python 3.
+Currently Pyinotify uses a separate code branch for handling Python ≥ 3. `setup.py` should automatically detect which branch to install. For instance `python3.1 setup.py` will use `python3/pyinotify.py`.
 
 ## Generate Documentation
 
