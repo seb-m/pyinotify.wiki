@@ -31,4 +31,4 @@ You can [[browse the documentation online|http://seb-m.github.com/pyinotify/]] o
 
 1. Install a recent version of Epydoc (package python-epydoc on Debian/Ubuntu systems)
 2. Under `python2/`, run `make doc`
-3. It generate a bunch of html files under `python2/docstrings/`
+3. It should generate a bunch of html files under `python2/docstrings/`
