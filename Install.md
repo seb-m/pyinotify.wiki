@@ -30,7 +30,7 @@ Currently Pyinotify uses a separate code branch for handling Python ≥ 3. `setu
 You can [[browse the documentation online|http://seb-m.github.com/pyinotify/]] or you can generate it directly from the source code with [[Epydoc|http://epydoc.sourceforge.net/]]:
 
 1. Install a recent version of Epydoc (package python-epydoc on Debian/Ubuntu systems)
-2. Under `python2` Run this command:
+2. Under `python2/` Run this command:
 ```sh
    make doc
 ```
