@@ -3,7 +3,7 @@
 * Linux kernel with inotify ≥ 2.6.13
 * Python ≥ 2.4
 
-## Install Pyinotify on Python 2.4+
+## Install Pyinotify
 
 1. Make sure `easy_install` is installed:
 ```sh
