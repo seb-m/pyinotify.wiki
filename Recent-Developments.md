@@ -1,6 +1,6 @@
 ## Changes introduced with Pyinotify 0.9.3
 
-* Added support for new command line option --comand to run a shell command on each event.
+* Added support for new command line option `--comand` to run a shell command on each event.
 * Notable bugfixes [[IN_Q_OVERFLOW handling|https://github.com/seb-m/pyinotify/commit/43f47fed3a28b7cd62cfcf1bcfa948d7499a0407]] and [[logger support|https://github.com/seb-m/pyinotify/commit/6bee47701efa5613605988af10593a3c69682ba3]].
 
 ## Changes introduced with Pyinotify 0.9.2
