@@ -28,22 +28,18 @@ Now there are several strategies for reading the events and taking appropriate a
 1. Monitoring endlessly with [[loop()|http://seb-m.github.com/pyinotify/pyinotify.Notifier-class.html#loop]]'s method of [[Notifier|http://seb-m.github.com/pyinotify/pyinotify.Notifier-class.html]], in this case the current process will be dedicated to this task, maybe interleaving each non-deterministic event loop with an unrelated callback method execution if needed (e.g. see method `on_loop()` in [[daemon.py|http://github.com/seb-m/pyinotify/tree/master/python2/examples/daemon.py]]).
 2. Monitoring periodically by constructing your `Notifier` with a `timeout` value and explicitly calling processing methods whenever it's convenient. In this case it does not block your current thread but it could also lead to a small loss of reactivity or an increased use of resources if `timeout` value is set too small. 
 3. Spawning a new thread for monitoring events independently, this method instantiates [[ThreadedNotifier|http://seb-m.github.com/pyinotify/pyinotify.ThreadedNotifier-class.html]].
+4. Asynchronously monitoring via the [[AsyncNotifier|http://seb-m.github.com/pyinotify/pyinotify.AsyncNotifier-class.html]] class.
 
 Which is the right strategy mainly depends on your needs and on your context, in the next sections we will briefly implement each ones of these strategies. 
 
-### Let's start with their common code
+### Common Code
 
 ```python
 import pyinotify
 
 # The watch manager stores the watches and provides operations on watches
 wm = pyinotify.WatchManager()
-```
 
-The following class inherits from [[ProcessEvent|http://seb-m.github.com/pyinotify/pyinotify.ProcessEvent-class.html]] (the processing base class), it will handle notifications and take actions through specifics processing methods whose the name follows this convention: process_EVENT_TYPE where EVENT_TYPE is the type of event to process (see [[EventsCodes|http://seb-m.github.com/pyinotify/pyinotify.EventsCodes-class.html]]).
-
-
-```python
 mask = pyinotify.IN_DELETE | pyinotify.IN_CREATE  # watched events
 
 class EventHandler(pyinotify.ProcessEvent):
@@ -54,9 +50,12 @@ class EventHandler(pyinotify.ProcessEvent):
         print "Removing:", event.pathname
 ```
 
+The EventHandler class inherits from a processing base class called [[ProcessEvent|http://seb-m.github.com/pyinotify/pyinotify.ProcessEvent-class.html]]; it handles notifications and takes actions through specific processing methods. For an EVENT_TYPE, a process_EVENT_TYPE function will execute. See [[EventsCodes|http://seb-m.github.com/pyinotify/pyinotify.EventsCodes-class.html]] for more details.
+
 Next, we describe respectively the code instanciating Notifier's class and the one using ThreadedNotifier
 
-Class [[Notifier|http://seb-m.github.com/pyinotify/pyinotify.Notifier-class.html]] (see [[tutorial_notifier.py|http://github.com/seb-m/pyinotify/tree/master/python2/examples/tutorial_notifier.py]]):
+### 1 & 2. Using the [[Notifier|http://seb-m.github.com/pyinotify/pyinotify.Notifier-class.html]] class
+The corresponding tutorial file can be found here: [[tutorial_notifier.py|http://github.com/seb-m/pyinotify/tree/master/python2/examples/tutorial_notifier.py]]).
 
 ```python
       handler = EventHandler()
@@ -95,7 +94,8 @@ And then check for and process events with a function such as this:
 
 This method is ideal for event-driven GUI applications (e.g. GTK). You can setup a timer event which calls `quick_check()` every few hundred milliseconds.  This primary advantage of this is that inotify's events are processed in the same thread as other GUI events thus avoiding the complexity of multi-threaded applications. The downside of this method could be the risk of over-polling if the timeout value is too short, you'll have to find the right balance between reactivity and resources overhead.
 
-Class [[ThreadedNotifier|http://seb-m.github.com/pyinotify/pyinotify.ThreadedNotifier-class.html]] (see [[tutorial_threadednotifier.py|http://github.com/seb-m/pyinotify/tree/master/python2/examples/tutorial_threadednotifier.py]]):
+### 3. Using the [[ThreadedNotifier|http://seb-m.github.com/pyinotify/pyinotify.ThreadedNotifier-class.html]] Class
+The corresponding tutorial file can be found here: [[tutorial_threadednotifier.py|http://github.com/seb-m/pyinotify/tree/master/python2/examples/tutorial_threadednotifier.py]]).
 
 ```python
       notifier = pyinotify.ThreadedNotifier(wm, EventHandler())
@@ -130,7 +130,8 @@ This is it, most of the code is written, next, we can add, update or remove watc
       notifier.stop()
 ```
 
-Class [[AsyncNotifier|http://seb-m.github.com/pyinotify/pyinotify.AsyncNotifier-class.html]] (see [[tutorial_asyncnotifier.py|http://github.com/seb-m/pyinotify/tree/master/python2/examples/tutorial_asyncnotifier.py]]):
+### 4. Using the [[AsyncNotifier|http://seb-m.github.com/pyinotify/pyinotify.AsyncNotifier-class.html]] Class
+The corresponding tutorial file can be found here: [[tutorial_asyncnotifier.py|http://github.com/seb-m/pyinotify/tree/master/python2/examples/tutorial_asyncnotifier.py]]).
 
 ```python
 notifier = pyinotify.AsyncNotifier(wm, EventHandler())
@@ -165,5 +166,4 @@ The first console should display now:
 Creating: /tmp/foo
 Removing: /tmp/foo
 ```
-
 
