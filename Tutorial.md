@@ -54,7 +54,7 @@ The EventHandler class inherits from a processing base class called [[ProcessEve
 
 Next, we describe respectively the code instanciating Notifier's class and the one using ThreadedNotifier
 
-### 1 & 2. Using the [[Notifier|http://seb-m.github.com/pyinotify/pyinotify.Notifier-class.html]] class
+### 1. Using the [[Notifier|http://seb-m.github.com/pyinotify/pyinotify.Notifier-class.html]] class without timeout
 The corresponding tutorial file can be found here: [[tutorial_notifier.py|http://github.com/seb-m/pyinotify/tree/master/python2/examples/tutorial_notifier.py]].
 
 ```python
@@ -75,13 +75,15 @@ With this last statement your program starts processing the events. The call to 
       notifier.loop()
 ```
 
-Alternatively, if you wish to check for events periodically, instead of blocking, construct your Notifier with a short timeout value:
+### 2. Using the [[Notifier|http://seb-m.github.com/pyinotify/pyinotify.Notifier-class.html]] class with a timeout
+
+Alternatively, if you wish to check for events periodically instead of blocking, construct your Notifier with a short timeout value:
 
 ```python
       notifier = Notifier(wm, p, timeout=10)
 ```
 
-And then check for and process events with a function such as this:
+And check for and process events with a function such as this:
 
 ```python
       def quick_check(notifier):
@@ -92,7 +94,7 @@ And then check for and process events with a function such as this:
                   notifier.process_events()
 ```
 
-This method is ideal for event-driven GUI applications (e.g. GTK). You can setup a timer event which calls `quick_check()` every few hundred milliseconds.  This primary advantage of this is that inotify's events are processed in the same thread as other GUI events thus avoiding the complexity of multi-threaded applications. The downside of this method could be the risk of over-polling if the timeout value is too short, you'll have to find the right balance between reactivity and resources overhead.
+This method is ideal for event-driven GUI applications (e.g. GTK). You can setup a timer event which calls `quick_check()` every few hundred milliseconds.  This primary advantage of this is that inotify's events are processed in the same thread as other GUI events thus avoiding the complexity of multi-threaded applications. On the downside, it risks over-polling if the timeout value is too small; you'll have to find the right balance between reactivity and resources overhead.
 
 ### 3. Using the [[ThreadedNotifier|http://seb-m.github.com/pyinotify/pyinotify.ThreadedNotifier-class.html]] Class
 The corresponding tutorial file can be found here: [[tutorial_threadednotifier.py|http://github.com/seb-m/pyinotify/tree/master/python2/examples/tutorial_threadednotifier.py]].
