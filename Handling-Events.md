@@ -18,14 +18,14 @@ class MyEventHandler(pyinotify.ProcessEvent):
         This method processes a specific type of event: IN_DELETE. event
         is an instance of Event.
         """
-        self._file_object.write('deleting: %s\n' event.pathname)
+        self._file_object.write('deleting: %s\n' % event.pathname)
 
     def process_IN_CLOSE(self, event):
         """
         This method is called on these events: IN_CLOSE_WRITE and
         IN_CLOSE_NOWRITE.
         """
-        self._file_object.write('closing: %s\n' event.pathname)
+        self._file_object.write('closing: %s\n' % event.pathname)
 
     def process_default(self, event):
         """
