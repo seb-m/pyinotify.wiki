@@ -20,5 +20,6 @@ Directly browse all these [[examples files|http://github.com/seb-m/pyinotify/tre
 
 * [[react|https://github.com/copton/react]], Alexander Bernauer's command line tool for inotify. Used for example to trigger execution of test suites when source files change.
 * [[spotter|http://github.com/borntyping/spotter]], another command line tool for running arbitrary commands when files change.
+* [[doit|http://pydoit.org]], a build-tool with built-in support for Pyinotify.
 
 If you wrote a short, self-contained example / project using Pyinotify and you want to share it, please edit this section or drop me a mail and I will include it here.
