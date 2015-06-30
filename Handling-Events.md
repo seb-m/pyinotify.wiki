@@ -7,9 +7,9 @@ import pyinotify
 class MyEventHandler(pyinotify.ProcessEvent):
     def my_init(self, file_object=sys.stdout):
         """
-        This is your constructor it is automatically called from ProcessEvent.__init__(),
-        And extra arguments passed to __init__() would be delegated automatically to 
-        my_init().
+        This is your constructor it is automatically called from
+        ProcessEvent.__init__(), And extra arguments passed to __init__() would
+        be delegated automatically to my_init().
         """
         self._file_object = file_object
 
