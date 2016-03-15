@@ -20,7 +20,7 @@ Details of the [[EventsCodes|http://seb-m.github.com/pyinotify/pyinotify.EventsC
 * `IN_DELETE_SELF`: a watched item itself was deleted
 * `IN_DONT_FOLLOW`: don't follow a symlink (since kernel 2.6.15)
 * `IN_IGNORED`: raised when a watch is removed. Probably useless for you, prefer using instead relying on `IN_DELETE*`
-* `IN_ISDIR`: always associated with an event triggered on a directory. The Event structure automatically provides this information via attribute `event.is_dir`
+* `IN_ISDIR`: always associated with an event triggered on a directory. The Event structure automatically provides this information via attribute `event.dir`
 * `IN_MASK_ADD`: to update a mask without overwriting the previous value (since kernel 2.6.14). Useful when updating a watch
 * `IN_MODIFY`: a file was modified
 * `IN_MOVE_SELF`:  a watched item was moved, currently its full pathname destination can only be known if its source and destination directories were both watched. Otherwise, the file is still being watched but you cannot rely anymore on the given path attribute `event.path`
