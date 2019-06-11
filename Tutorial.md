@@ -23,7 +23,7 @@ $ python pyinotify.py -h
 ## Short Tutorial 
 Let's start a more detailed example. Say, we want to monitor the temp directory `/tmp` and all its subdirectories for every new file creation or deletion. For sake of simplicity, we only print messages for every notification on standard output.
 
-Now there are several strategies for reading the events and taking appropriate actions, among them there are three popular patterns:
+Now there are several strategies for reading the events and taking appropriate actions, among them there are four popular patterns:
 
 1. Monitoring endlessly with [[loop()|http://seb-m.github.com/pyinotify/pyinotify.Notifier-class.html#loop]]'s method of [[Notifier|http://seb-m.github.com/pyinotify/pyinotify.Notifier-class.html]], in this case the current process will be dedicated to this task, maybe interleaving each non-deterministic event loop with an unrelated callback method execution if needed (e.g. see method `on_loop()` in [[daemon.py|http://github.com/seb-m/pyinotify/tree/master/python2/examples/daemon.py]]).
 2. Monitoring periodically by constructing your `Notifier` with a `timeout` value and explicitly calling processing methods whenever it's convenient. In this case it does not block your current thread but it could also lead to a small loss of reactivity or an increased use of resources if `timeout` value is set too small. 
