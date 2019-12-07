@@ -52,7 +52,7 @@ class EventHandler(pyinotify.ProcessEvent):
 
 The EventHandler class inherits from a processing base class called [[ProcessEvent|http://seb-m.github.com/pyinotify/pyinotify.ProcessEvent-class.html]]; it handles notifications and takes actions through specific processing methods. For an EVENT_TYPE, a process_EVENT_TYPE function will execute. See [[EventsCodes|http://seb-m.github.com/pyinotify/pyinotify.EventsCodes-class.html]] for more details.
 
-Next, we describe respectively the code instanciating Notifier's class and the one using ThreadedNotifier
+Next, we describe respectively the code instantiating Notifier's class and the one using ThreadedNotifier
 
 ### 1. Using the [[Notifier|http://seb-m.github.com/pyinotify/pyinotify.Notifier-class.html]] class without timeout
 The corresponding tutorial file can be found here: [[tutorial_notifier.py|http://github.com/seb-m/pyinotify/tree/master/python2/examples/tutorial_notifier.py]].
@@ -69,7 +69,7 @@ The next statement [[adds a new watch|http://seb-m.github.com/pyinotify/pyinotif
       wdd = wm.add_watch('/tmp', mask, rec=True)
 ```
 
-With this last statement your program starts processing the events. The call to this method is blocking until we type `c-c` (sigint)
+With this last statement, your program starts processing the events. The call to this method is blocking until we type `c-c` (sigint)
 
 ```python
       notifier.loop()
