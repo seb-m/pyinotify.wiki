@@ -80,7 +80,7 @@ With this last statement, your program starts processing the events. The call to
 Alternatively, if you wish to check for events periodically instead of blocking, construct your Notifier with a short timeout value:
 
 ```python
-      notifier = Notifier(wm, p, timeout=10)
+      notifier = pyinotify.Notifier(wm, p, timeout=10)
 ```
 
 And check for and process events with a function such as this:
