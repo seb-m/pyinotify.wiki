@@ -6,7 +6,7 @@ Pyinotify is a Python module for monitoring filesystems changes. Pyinotify relie
 * [[Install]]
 * [[List of examples|List-of-Examples]]
 * [[Tutorial]]
-* [[Generated documentation|http://seb-m.github.com/pyinotify/]] (the most up-to-date documentation)
+* [[Generated documentation|http://github.com/seb-m/pyinotify/]] (the most up-to-date documentation)
 * [[Inotify's man-page|http://www.kernel.org/doc/man-pages/online/pages/man7/inotify.7.html]]
 * [[Events types and inotify flags|Events-types]]
 * [[Handling events|Handling-Events]]
