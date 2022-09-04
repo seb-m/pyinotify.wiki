@@ -21,7 +21,7 @@ Directly browse all these [[examples files|http://github.com/seb-m/pyinotify/tre
 * [[react|https://github.com/copton/react]], Alexander Bernauer's command line tool for inotify. Used for example to trigger execution of test suites when source files change.
 * [[spotter|http://github.com/borntyping/spotter]], another command line tool for running arbitrary commands when files change.
 * [[doit|http://pydoit.org]], a build-tool with built-in support for Pyinotify.
-* [[pyinotifyd|https://github.com/spacefreak86/pyinotifyd]], A daemon to monitore filesystems events with inotify on Linux and execute tasks (Python methods or Shell commands) with an optional delay
-* [[watchit|https://github.com/ichthyosaurus/watchit]], a command line tool for waiting for files to get modified, with optional support for basic polling
+* [[pyinotifyd|https://github.com/spacefreak86/pyinotifyd]], A daemon for monitoring filesystem events with inotify on Linux and execute tasks (Python methods or Shell commands) with an optional delay.
+* [[watchit|https://github.com/ichthyosaurus/watchit]], a command line tool for waiting for files to get modified, with optional support for basic polling.
 
 If you wrote a short, self-contained example / project using Pyinotify and you want to share it, please edit this section or drop me a mail and I will include it here.
