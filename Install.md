@@ -3,7 +3,15 @@
 * Linux kernel with inotify ≥ 2.6.13
 * Python ≥ 2.4
 
-## Install Pyinotify
+## Install Pyinotify on Python 3.x
+
+```
+pip3 install pyinotify
+```
+
+Currently Pyinotify uses a separate code branch for handling Python ≥ 3. `setup.py` should automatically detect which branch to install. For instance `python3.1 setup.py` will use `python3/pyinotify.py`.
+
+## Install Pyinotify on Python 2.x
 
 1. Make sure `easy_install` is installed:
 ```sh
@@ -20,10 +28,6 @@
 ```sh
    python -m pyinotify -v /tmp  # This will run pyinotify and watch /tmp 
 ```
-
-## Install Pyinotify on Python 3.x
-
-Currently Pyinotify uses a separate code branch for handling Python ≥ 3. `setup.py` should automatically detect which branch to install. For instance `python3.1 setup.py` will use `python3/pyinotify.py`.
 
 ## Generate Documentation
 
